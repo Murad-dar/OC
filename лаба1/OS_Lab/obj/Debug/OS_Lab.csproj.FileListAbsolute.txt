@@ -1,0 +1,11 @@
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\bin\Debug\OS_Lab.exe.config
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\bin\Debug\OS_Lab.exe
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\bin\Debug\OS_Lab.pdb
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.csproj.AssemblyReference.cache
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.Form1.resources
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.Properties.Resources.resources
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.csproj.GenerateResource.cache
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.exe
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.pdb
+C:\Users\ASUS\Documents\Visual Studio 2022\Projects\OS_Lab\obj\Debug\OS_Lab.exe.config
